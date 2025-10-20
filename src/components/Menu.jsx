@@ -1,6 +1,15 @@
-const Menu = () => {
+import MenuItem from "./MenuItem"
+
+const Menu = ({ itens }) => {
   return (
-    <div>Menu</div>
+    <div>
+        {itens.map((item) => (
+            <MenuItem 
+                key={item}
+                {...item}
+            />
+        ))}
+    </div>
   )
 }
 
